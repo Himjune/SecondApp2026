@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
@@ -20,10 +21,12 @@ class MainActivity : ComponentActivity() {
         setContent {
             SecondApp2026Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Всеволод",
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                    Column(modifier = Modifier.padding(innerPadding)) {
+                        Greeting("Роман")
+                        Greeting("Всеволод")
+                        Greeting("Татьяна")
+                        Greeting("Алексей")
+                    }
                 }
             }
         }
@@ -42,6 +45,11 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     SecondApp2026Theme {
-        Greeting("Android")
+        Column {
+            Greeting("Роман")
+            Greeting("Всеволод")
+            Greeting("Татьяна")
+            Greeting("Алексей")
+        }
     }
 }
