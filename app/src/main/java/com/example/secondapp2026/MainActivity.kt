@@ -29,6 +29,12 @@ class MainActivity : ComponentActivity() {
                         name = "Всеволод",
                         modifier = Modifier.padding(innerPadding)
                     )
+
+
+                    Greeting(
+                        name = "Татьяна",
+                        modifier = Modifier.padding(innerPadding)
+                    )
                 }
             }
         }
